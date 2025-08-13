@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Take a Quiz - Quiz Master</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-question-circle"></i> Quiz Master</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="leaderboard.html">Leaderboard</a></li>
+                    <li><a href="php/login.php" class="btn btn-primary">Login</a></li>
+                    <li><a href="php/signup.php" class="btn btn-secondary">Sign Up</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <div class="quiz-container">
+            <!-- Category Selection Section -->
+            <div class="category-selection">
+                <div class="quiz-header">
+                    <h2>Choose a Category</h2>
+                    <p>Select a category to start your quiz</p>
+                </div>
+                <div class="quiz-body">
+                    <div class="form-group">
+                        <label for="category-select">Quiz Category:</label>
+                        <select id="category-select" class="form-control">
+                            <option value="general">General Knowledge</option>
+                            <option value="science">Science</option>
+                            <option value="history">History</option>
+                            <option value="geography">Geography</option>
+                            <option value="sports">Sports</option>
+                            <option value="entertainment">Entertainment</option>
+                        </select>
+                    </div>
+                    <button id="start-quiz-btn" class="btn btn-primary btn-large">Start Quiz</button>
+                </div>
+            </div>
+
+            <!-- Quiz Content Section (Hidden initially) -->
+            <div class="quiz-content" style="display: none;">
+                <div class="quiz-header">
+                    <h2>Quiz in Progress</h2>
+                </div>
+                <div class="quiz-info">
+                    <div class="quiz-progress" id="progress">Question 1/10</div>
+                    <div class="quiz-timer">
+                        <i class="fas fa-clock"></i> <span id="timer">30</span>
+                    </div>
+                </div>
+                <div class="quiz-body">
+                    <div class="question">
+                        <h3 id="question">Loading question...</h3>
+                    </div>
+                    <div class="options" id="options-container">
+                        <!-- Options will be added dynamically -->
+                    </div>
+                </div>
+                <div class="quiz-footer">
+                    <button id="next-btn" class="btn btn-primary" style="display: none;">Next Question</button>
+                </div>
+            </div>
+
+            <!-- Results Section (Hidden initially) -->
+            <div class="results-container" style="display: none;">
+                <div class="results-header">
+                    <h2>Quiz Results</h2>
+                    <div class="results-score" id="final-score">85%</div>
+                </div>
+                <div class="results-body">
+                    <div class="results-summary">
+                        <div class="summary-item">
+                            <div class="summary-value correct-value" id="correct-answers">8</div>
+                            <div class="summary-label">Correct</div>
+                        </div>
+                        <div class="summary-item">
+                            <div class="summary-value incorrect-value" id="incorrect-answers">2</div>
+                            <div class="summary-label">Incorrect</div>
+                        </div>
+                        <div class="summary-item">
+                            <div class="summary-value" id="time-spent">3:45</div>
+                            <div class="summary-label">Time</div>
+                        </div>
+                    </div>
+                    <div class="results-actions">
+                        <button id="play-again-btn" class="btn btn-primary">Play Again</button>
+                        <button id="home-btn" class="btn btn-secondary">Go Home</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2><i class="fas fa-question-circle"></i> Quiz Master</h2>
+                    <p>Test your knowledge, challenge your friends</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="leaderboard.html">Leaderboard</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-categories">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="quiz.html?category=geography">Geography</a></li>
+                        <li><a href="quiz.html?category=history">History</a></li>
+                        <li><a href="quiz.html?category=science">Science</a></li>
+                        <li><a href="quiz.html?category=sports">Sports</a></li>
+                        <li><a href="categories.html">View All</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Quiz Master. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/quiz.js"></script>
+</body>
+</html> 

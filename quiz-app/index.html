@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Master - Test Your Knowledge</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1><i class="fas fa-question-circle"></i> Quiz Master</h1>
+            <nav>
+                <ul>
+                    <li><a href="index.html" class="active">Home</a></li>
+                    <li><a href="categories.html">Categories</a></li>
+                    <li><a href="leaderboard.html">Leaderboard</a></li>
+                    <li><a href="php/login.php" class="btn btn-primary">Login</a></li>
+                    <li><a href="php/signup.php" class="btn btn-secondary">Sign Up</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Challenge Your Knowledge</h2>
+                <p>Test yourself with thousands of questions across multiple categories</p>
+                <div class="cta-buttons">
+                    <a href="categories.html" class="btn btn-large btn-primary">Start Quiz Now</a>
+                    <a href="php/signup.php" class="btn btn-large btn-secondary">Create Account</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">Why Choose Quiz Master?</h2>
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <i class="fas fa-globe feature-icon"></i>
+                    <h3>Multiple Categories</h3>
+                    <p>From Geography to Mathematics, History to Sports, we've got it all!</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-clock feature-icon"></i>
+                    <h3>Timed Challenges</h3>
+                    <p>Test your knowledge under pressure with our timed quizzes</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-trophy feature-icon"></i>
+                    <h3>Compete Globally</h3>
+                    <p>Compare your scores with players from around the world</p>
+                </div>
+                <div class="feature-card">
+                    <i class="fas fa-sync-alt feature-icon"></i>
+                    <h3>Always Fresh</h3>
+                    <p>New questions added regularly to keep you challenged</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories-preview">
+        <div class="container">
+            <h2 class="section-title">Popular Categories</h2>
+            <div class="category-grid">
+                <a href="quiz.html?category=geography" class="category-card geography">
+                    <div class="category-content">
+                        <h3>Geography</h3>
+                        <p>Test your knowledge of countries, capitals, and landmarks</p>
+                    </div>
+                </a>
+                <a href="quiz.html?category=history" class="category-card history">
+                    <div class="category-content">
+                        <h3>History</h3>
+                        <p>Journey through time with historical events and figures</p>
+                    </div>
+                </a>
+                <a href="quiz.html?category=science" class="category-card science">
+                    <div class="category-content">
+                        <h3>Science</h3>
+                        <p>Explore the wonders of biology, chemistry, and physics</p>
+                    </div>
+                </a>
+                <a href="quiz.html?category=sports" class="category-card sports">
+                    <div class="category-content">
+                        <h3>Sports</h3>
+                        <p>Challenge yourself with questions about various sports</p>
+                    </div>
+                </a>
+            </div>
+            <div class="center-button">
+                <a href="categories.html" class="btn btn-primary">View All Categories</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonials">
+        <div class="container">
+            <h2 class="section-title">What Our Users Say</h2>
+            <div class="testimonial-slider">
+                <div class="testimonial">
+                    <p>"Quiz Master has helped me prepare for my geography exams in a fun and engaging way!"</p>
+                    <div class="testimonial-author">- Sarah J.</div>
+                </div>
+                <div class="testimonial">
+                    <p>"I love competing with my friends to see who can get the highest score. So addictive!"</p>
+                    <div class="testimonial-author">- Michael T.</div>
+                </div>
+                <div class="testimonial">
+                    <p>"The variety of questions keeps me coming back. I learn something new every day."</p>
+                    <div class="testimonial-author">- David R.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2><i class="fas fa-question-circle"></i> Quiz Master</h2>
+                    <p>Test your knowledge, challenge your friends</p>
+                </div>
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="categories.html">Categories</a></li>
+                        <li><a href="leaderboard.html">Leaderboard</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-categories">
+                    <h3>Categories</h3>
+                    <ul>
+                        <li><a href="quiz.html?category=geography">Geography</a></li>
+                        <li><a href="quiz.html?category=history">History</a></li>
+                        <li><a href="quiz.html?category=science">Science</a></li>
+                        <li><a href="quiz.html?category=sports">Sports</a></li>
+                        <li><a href="categories.html">View All</a></li>
+                    </ul>
+                </div>
+                <div class="footer-social">
+                    <h3>Connect With Us</h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Quiz Master. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
